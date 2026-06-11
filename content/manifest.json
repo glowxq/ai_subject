@@ -1,0 +1,116 @@
+{
+  "subject": "高中数学",
+  "chapters": [
+    {
+      "id": "sets-logic",
+      "title": "集合与常用逻辑用语",
+      "topics": [
+        { "id": "sets", "title": "集合的概念与运算", "file": "sets-logic/sets.md" },
+        { "id": "logic", "title": "充分条件与必要条件", "file": "sets-logic/logic.md" },
+        { "id": "quantifiers", "title": "全称量词与存在量词", "file": "sets-logic/quantifiers.md" }
+      ]
+    },
+    {
+      "id": "inequalities",
+      "title": "不等式",
+      "topics": [
+        { "id": "basic-inequality", "title": "基本不等式", "file": "inequalities/basic-inequality.md" },
+        { "id": "inequality-solve", "title": "一元二次与分式不等式", "file": "inequalities/inequality-solve.md" }
+      ]
+    },
+    {
+      "id": "functions",
+      "title": "函数",
+      "topics": [
+        { "id": "function-concept", "title": "函数的概念与性质", "file": "functions/function-concept.md" },
+        { "id": "monotonicity", "title": "函数的单调性与奇偶性", "file": "functions/monotonicity.md" },
+        { "id": "quadratic", "title": "二次函数与一元二次不等式", "file": "functions/quadratic.md" }
+      ]
+    },
+    {
+      "id": "exp-log",
+      "title": "指数函数与对数函数",
+      "topics": [
+        { "id": "exponential", "title": "指数与指数函数", "file": "exp-log/exponential.md" },
+        { "id": "logarithm", "title": "对数与对数函数", "file": "exp-log/logarithm.md" }
+      ]
+    },
+    {
+      "id": "trigonometry",
+      "title": "三角函数",
+      "topics": [
+        { "id": "trig-basics", "title": "三角函数的定义与基本关系", "file": "trigonometry/trig-basics.md" },
+        { "id": "trig-identities", "title": "三角恒等变换", "file": "trigonometry/trig-identities.md" },
+        { "id": "trig-graph", "title": "三角函数的图象与性质", "file": "trigonometry/trig-graph.md" }
+      ]
+    },
+    {
+      "id": "solve-triangle",
+      "title": "解三角形",
+      "topics": [
+        { "id": "sine-cosine-law", "title": "正弦定理与余弦定理", "file": "solve-triangle/sine-cosine-law.md" }
+      ]
+    },
+    {
+      "id": "vectors",
+      "title": "平面向量",
+      "topics": [
+        { "id": "vector-basics", "title": "平面向量的概念与线性运算", "file": "vectors/vector-basics.md" },
+        { "id": "vector-dot", "title": "平面向量的数量积", "file": "vectors/vector-dot.md" }
+      ]
+    },
+    {
+      "id": "sequences",
+      "title": "数列",
+      "topics": [
+        { "id": "arithmetic", "title": "等差数列", "file": "sequences/arithmetic.md" },
+        { "id": "geometric", "title": "等比数列", "file": "sequences/geometric.md" }
+      ]
+    },
+    {
+      "id": "complex",
+      "title": "复数",
+      "topics": [
+        { "id": "complex-basics", "title": "复数的概念与运算", "file": "complex/complex-basics.md" }
+      ]
+    },
+    {
+      "id": "solid-geometry",
+      "title": "立体几何",
+      "topics": [
+        { "id": "spatial-relation", "title": "空间点线面的位置关系", "file": "solid-geometry/spatial-relation.md" }
+      ]
+    },
+    {
+      "id": "analytic-geometry",
+      "title": "解析几何",
+      "topics": [
+        { "id": "line-circle", "title": "直线与圆", "file": "analytic-geometry/line-circle.md" },
+        { "id": "conic", "title": "圆锥曲线", "file": "analytic-geometry/conic.md" }
+      ]
+    },
+    {
+      "id": "probability-statistics",
+      "title": "概率与统计",
+      "topics": [
+        { "id": "probability", "title": "古典概型与概率", "file": "probability-statistics/probability.md" },
+        { "id": "statistics", "title": "统计与抽样", "file": "probability-statistics/statistics.md" }
+      ]
+    },
+    {
+      "id": "counting",
+      "title": "计数原理",
+      "topics": [
+        { "id": "permutation-combination", "title": "排列、组合与二项式定理", "file": "counting/permutation-combination.md" }
+      ]
+    },
+    {
+      "id": "derivative",
+      "title": "导数及其应用",
+      "topics": [
+        { "id": "derivative-basics", "title": "导数的概念与运算", "file": "derivative/derivative-basics.md" },
+        { "id": "derivative-application", "title": "导数的应用", "file": "derivative/derivative-application.md" }
+      ]
+    }
+  ]
+}
